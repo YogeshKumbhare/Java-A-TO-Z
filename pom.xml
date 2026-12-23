@@ -22,9 +22,6 @@
                         <configuration>
                             <!-- Compile to Java 17 bytecode so classes run on a Java 17 JVM -->
                             <release>17</release>
-                            <source>21</source>
-                            <target>21</target>
-                            <compilerArgs>--enable-preview</compilerArgs>
                         </configuration>
                     </plugin>
         </plugins>
